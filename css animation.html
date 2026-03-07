@@ -1,0 +1,49 @@
+<html>
+<head>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: rgb(52, 49, 46);
+        }
+        .card{
+            width: 350px;
+            height: 350px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            line-height: 350px;
+            margin: -150px;
+            background: white;
+            color: #03446A;
+            text-align: center;
+            font-size: 40px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0 ,1);
+            animation-name: sample; 
+            animation-duration: 2s;
+            animation-timing-function: cubic-bezier(0.1,0.2,0.3,0.1);
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate; 
+
+            animation: sample 2s  cubic-bezier(0.4,0.5,0.3,0.2) 1s infinite alternate; 
+        }
+
+        @keyframes sample{ 
+            0%{ border-radius: 0%;} 
+            25%{background: skyblue;}
+            40%{background: seagreen;}
+            100%{border-radius: 50% ; background-color: tomato; color:white;}  
+
+        }
+
+        </style>
+</head>
+<body>
+    <h1 style="margin: 50px; text-align: center;"> <text-align><center><font color="grey">Munasif Ali Aree : CSS Animation</font></center></text-align>  </h1>
+
+    <div class="card">
+        Munasif Ali Aree
+    </div>
+    
+</body>
+</html>
